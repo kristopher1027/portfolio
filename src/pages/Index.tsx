@@ -20,7 +20,7 @@ const skillCategories = [
 
 const capabilities = [
   { icon: PanelsTopLeft, title: "Product thinking", text: "I shape clear, accessible interfaces around the people and problems a product is meant to serve." },
-  { icon: Code2, title: "Full-stack development", text: "I build responsive frontends, dependable APIs and the data foundations that bring a product together." },
+  { icon: Code2, title: "Backend development", text: "I build dependable APIs, secure services and the data foundations that bring products together." },
   { icon: BrainCircuit, title: "Applied AI", text: "I connect language models and retrieval systems to real workflows, with useful context and careful boundaries." },
 ];
 
@@ -88,7 +88,7 @@ const Index = () => {
             <p className="availability-pill"><span /> Open to internship opportunities</p>
             <p className="hero-kicker"><span /> Independent developer · Nigeria</p>
             <h1 id="hero-title">I build <span>software that solves real problems.</span></h1>
-            <p className="hero-role">Full-stack developer · AI engineer</p>
+            <p className="hero-role">Backend Developer · AI Engineering Enthusiast</p>
             <p className="hero-intro">
               I build web applications, backend systems and practical AI-powered tools. My work focuses on clear product workflows, secure data and software that solves real problems.
             </p>
@@ -131,17 +131,17 @@ const Index = () => {
             <div className="about-portrait-wrap">
               <span className="portrait-index">CO / 01</span>
               <div className="about-portrait">
-                <img src={portrait} alt="Christopher Okoh, full-stack and AI engineer" loading="lazy" />
+                <img src={portrait} alt="Christopher Okoh, backend developer and AI engineering enthusiast" loading="lazy" />
               </div>
               <span className="portrait-caption">Nigeria · Available worldwide</span>
             </div>
             
             <div className="about-copy">
               <p className="about-lead">
-                I’m Christopher Okoh, a Nigeria-based full-stack developer focused on backend engineering and applied AI. I enjoy turning complex requirements into software people can use with confidence.
+                I’m Christopher Okoh, a Nigeria-based backend developer and AI engineering enthusiast. I enjoy turning complex requirements into software people can use with confidence.
               </p>
               <p>
-                My work spans frontend development, API design, database-backed applications and AI integration. I start by understanding the user and the problem, then make deliberate technical choices to keep the product useful, secure and maintainable.
+                My work focuses on backend development, API design, database-backed applications and AI integration. I start by understanding the user and the problem, then make deliberate technical choices to keep the product useful, secure and maintainable.
               </p>
               <div className="about-meta">
                 <span><MapPin size={15} aria-hidden="true" /> Based in Nigeria</span>
