@@ -27,6 +27,7 @@ const capabilities = [
 const contactEmail = "xtopher1027@gmail.com"; // Update with your real email
 
 const milestones = [
+  { name: "University of the People (UoPeople)", detail: "Bachelor of Science (BSc) in Computer Science", status: "In progress", description: "Currently pursuing an undergraduate degree in Computer Science." },
   { name: "Learn2Earn Fellow", detail: "AI & Software Engineering", status: "In progress", description: "Building AI-powered tools and full-stack applications through hands-on projects and collaboration." },
   { name: "Nithub × DataCamp", detail: "Data & AI scholarship", status: "In progress", description: "Data science, machine learning, and AI fundamentals scholarship." },
   { name: "3MTT Fellow", detail: "Technology & Innovation", status: "In progress", description: "National fellowship focused on technical excellence and innovation." },
